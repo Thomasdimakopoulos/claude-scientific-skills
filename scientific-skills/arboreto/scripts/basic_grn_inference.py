@@ -21,8 +21,6 @@ from arboreto.algo import grnboost2
 from arboreto.utils import load_tf_names
 
 
-import utils.transport
-import utils.session
 def run_grn_inference(expression_file, output_file, tf_file=None, seed=777):
     """
     Run GRN inference using GRNBoost2.
